@@ -7154,11 +7154,6 @@
     "name": "江苏城市",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏城市.png"
   },
-  "345": {
-    "epgid": "345",
-    "name": "江苏影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏影视.png"
-  },
   "347": {
     "epgid": "347",
     "name": "江苏休闲体育",
@@ -7249,6 +7244,16 @@
     "name": "山东体育",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东体育.png"
   },
+  "730": {
+    "epgid": "730",
+    "name": "山东农科",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东农科.png"
+  },
+  "732": {
+    "epgid": "732",
+    "name": "山东少儿",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东少儿.png"
+  },
   "734": {
     "epgid": "734",
     "name": "山东综艺",
@@ -7273,6 +7278,16 @@
     "epgid": "834",
     "name": "河南电视剧",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南电视剧.png"
+  },
+  "835": {
+    "epgid": "835",
+    "name": "河南新闻",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南新闻.png"
+  },
+  "837": {
+    "epgid": "837",
+    "name": "河南公共",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南公共.png"
   },
   "838": {
     "epgid": "838",
@@ -7364,11 +7379,6 @@
     "name": "湖北垄上",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北垄上.png"
   },
-  "1128": {
-    "epgid": "1128",
-    "name": "海南综合",
-    "logo": ""
-  },
   "1129": {
     "epgid": "1129",
     "name": "海南新闻",
@@ -7443,11 +7453,6 @@
     "epgid": "1181",
     "name": "BTV新闻",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV新闻.png"
-  },
-  "1185": {
-    "epgid": "1185",
-    "name": "内蒙蒙语卫视",
-    "logo": ""
   },
   "1186": {
     "epgid": "1186",
@@ -7589,11 +7594,6 @@
     "name": "湖南电影",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南电影.png"
   },
-  "1323": {
-    "epgid": "1323",
-    "name": "湖南经视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南经视.png"
-  },
   "1324": {
     "epgid": "1324",
     "name": "金鹰纪实",
@@ -7704,11 +7704,6 @@
     "name": "嘉佳卡通",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嘉佳卡通.png"
   },
-  "1436": {
-    "epgid": "1436",
-    "name": "广东体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东体育.png"
-  },
   "1439": {
     "epgid": "1439",
     "name": "广东新闻",
@@ -7744,16 +7739,6 @@
     "name": "广东综艺",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东综艺.png"
   },
-  "1867": {
-    "epgid": "1867",
-    "name": "广东经济",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东经济.png"
-  },
-  "1868": {
-    "epgid": "1868",
-    "name": "广东少儿",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东少儿.png"
-  },
   "1940": {
     "epgid": "1940",
     "name": "新疆哈语",
@@ -7774,25 +7759,10 @@
     "name": "新疆体育",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新疆体育.png"
   },
-  "1945": {
-    "epgid": "1945",
-    "name": "新疆少儿",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新疆少儿.png"
-  },
   "1953": {
     "epgid": "1953",
     "name": "宁夏文旅",
     "logo": ""
-  },
-  "1954": {
-    "epgid": "1954",
-    "name": "青海都市",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/青海都市.png"
-  },
-  "1955": {
-    "epgid": "1955",
-    "name": "青海经视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/青海经视.png"
   },
   "1957": {
     "epgid": "1957",
@@ -7874,11 +7844,6 @@
     "name": "海南少儿",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南少儿.png"
   },
-  "1995": {
-    "epgid": "1995",
-    "name": "大湾区卫视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大湾区卫视.png"
-  },
   "1996": {
     "epgid": "1996",
     "name": "广东民生",
@@ -7888,6 +7853,16 @@
     "epgid": "2002",
     "name": "湖南爱晚",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南爱晚.png"
+  },
+  "2007": {
+    "epgid": "2007",
+    "name": "山东文旅",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东文旅.png"
+  },
+  "2008": {
+    "epgid": "2008",
+    "name": "山东新闻",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png"
   },
   "2011": {
     "epgid": "2011",
