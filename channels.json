@@ -6994,11 +6994,6 @@
     "name": "央视精品",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/央视精品.png"
   },
-  "1662": {
-    "epgid": "1662",
-    "name": "汽摩",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/汽摩.png"
-  },
   "1667": {
     "epgid": "1667",
     "name": "天元围棋",
@@ -7134,31 +7129,6 @@
     "name": "天津新闻",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津新闻.png"
   },
-  "344": {
-    "epgid": "344",
-    "name": "江苏城市",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏城市.png"
-  },
-  "347": {
-    "epgid": "347",
-    "name": "江苏休闲体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏休闲体育.png"
-  },
-  "348": {
-    "epgid": "348",
-    "name": "优漫卡通",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/优漫卡通.png"
-  },
-  "349": {
-    "epgid": "349",
-    "name": "江苏新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏新闻.png"
-  },
-  "351": {
-    "epgid": "351",
-    "name": "江苏综艺",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/江苏综艺.png"
-  },
   "534": {
     "epgid": "534",
     "name": "贵州影视",
@@ -7229,16 +7199,6 @@
     "name": "山东体育",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东体育.png"
   },
-  "730": {
-    "epgid": "730",
-    "name": "山东农科",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东农科.png"
-  },
-  "732": {
-    "epgid": "732",
-    "name": "山东少儿",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东少儿.png"
-  },
   "734": {
     "epgid": "734",
     "name": "山东综艺",
@@ -7263,16 +7223,6 @@
     "epgid": "834",
     "name": "河南电视剧",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南电视剧.png"
-  },
-  "835": {
-    "epgid": "835",
-    "name": "河南新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南新闻.png"
-  },
-  "837": {
-    "epgid": "837",
-    "name": "河南公共",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/河南公共.png"
   },
   "838": {
     "epgid": "838",
@@ -7363,16 +7313,6 @@
     "epgid": "1086",
     "name": "湖北垄上",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖北垄上.png"
-  },
-  "1129": {
-    "epgid": "1129",
-    "name": "海南新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南新闻.png"
-  },
-  "1130": {
-    "epgid": "1130",
-    "name": "海南公共",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南公共.png"
   },
   "1138": {
     "epgid": "1138",
@@ -7539,26 +7479,6 @@
     "name": "游戏风云",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/游戏风云.png"
   },
-  "1284": {
-    "epgid": "1284",
-    "name": "上视新闻频道,上视新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海新闻综合.png"
-  },
-  "1285": {
-    "epgid": "1285",
-    "name": "第一财经",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/第一财经.png"
-  },
-  "1286": {
-    "epgid": "1286",
-    "name": "东方影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方影视.png"
-  },
-  "1287": {
-    "epgid": "1287",
-    "name": "五星体育频道,五星体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海五星体育.png"
-  },
   "1293": {
     "epgid": "1293",
     "name": "中国交通频道,中国交通",
@@ -7689,6 +7609,11 @@
     "name": "嘉佳卡通",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嘉佳卡通.png"
   },
+  "1436": {
+    "epgid": "1436",
+    "name": "广东体育",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东体育.png"
+  },
   "1439": {
     "epgid": "1439",
     "name": "广东新闻",
@@ -7724,6 +7649,11 @@
     "name": "广东综艺",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东综艺.png"
   },
+  "1868": {
+    "epgid": "1868",
+    "name": "广东少儿",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东少儿.png"
+  },
   "1940": {
     "epgid": "1940",
     "name": "新疆哈语",
@@ -7753,31 +7683,6 @@
     "epgid": "1957",
     "name": "甘肃科教",
     "logo": ""
-  },
-  "1960": {
-    "epgid": "1960",
-    "name": "陕西新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西新闻.png"
-  },
-  "1961": {
-    "epgid": "1961",
-    "name": "陕西都市",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西都市.png"
-  },
-  "1962": {
-    "epgid": "1962",
-    "name": "陕西银龄",
-    "logo": ""
-  },
-  "1963": {
-    "epgid": "1963",
-    "name": "陕西秦腔",
-    "logo": ""
-  },
-  "1964": {
-    "epgid": "1964",
-    "name": "陕西体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/陕西体育.png"
   },
   "1967": {
     "epgid": "1967",
@@ -7814,21 +7719,6 @@
     "name": "重庆红叶",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/重庆.png"
   },
-  "1990": {
-    "epgid": "1990",
-    "name": "海南自贸",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南自贸.png"
-  },
-  "1991": {
-    "epgid": "1991",
-    "name": "海南文旅",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南文旅.png"
-  },
-  "1992": {
-    "epgid": "1992",
-    "name": "海南少儿",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/海南少儿.png"
-  },
   "1996": {
     "epgid": "1996",
     "name": "广东民生",
@@ -7838,16 +7728,6 @@
     "epgid": "2002",
     "name": "湖南爱晚",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/湖南爱晚.png"
-  },
-  "2007": {
-    "epgid": "2007",
-    "name": "山东文旅",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东文旅.png"
-  },
-  "2008": {
-    "epgid": "2008",
-    "name": "山东新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东新闻.png"
   },
   "2011": {
     "epgid": "2011",
@@ -7949,16 +7829,6 @@
     "name": "山西影视",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西影视.png"
   },
-  "2048": {
-    "epgid": "2048",
-    "name": "山西社会与法治",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西社会与法治.png"
-  },
-  "2049": {
-    "epgid": "2049",
-    "name": "山西文体生活",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山西文体生活.png"
-  },
   "2051": {
     "epgid": "2051",
     "name": "吉视生活",
@@ -8028,11 +7898,6 @@
     "epgid": "217",
     "name": "华视新闻",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华视新闻.png"
-  },
-  "218": {
-    "epgid": "218",
-    "name": "GoodTV2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GOODTV2.png"
   },
   "220": {
     "epgid": "220",
