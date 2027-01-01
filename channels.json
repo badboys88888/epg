@@ -484,11 +484,6 @@
     "name": "NHK WORLD-JAPAN",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLD.png"
   },
-  "434391": {
-    "epgid": "434391",
-    "name": "Pet Club TV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/PETCLUBTV.png"
-  },
   "456500": {
     "epgid": "456500",
     "name": "南桃園節目總表",
@@ -1129,11 +1124,6 @@
     "name": "靖天綜合台",
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917034757155394_71.jpg"
   },
-  "456639": {
-    "epgid": "456639",
-    "name": "寶島文化台",
-    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917034811361784_74.jpg"
-  },
   "456640": {
     "epgid": "456640",
     "name": "TaiwanPlus",
@@ -1273,11 +1263,6 @@
     "epgid": "456667",
     "name": "罪案偵緝頻道",
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035713645662_79.jpg"
-  },
-  "456668": {
-    "epgid": "456668",
-    "name": "寵物頻道",
-    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035732408986_14.jpg"
   },
   "456670": {
     "epgid": "456670",
@@ -1464,6 +1449,11 @@
     "name": "香蕉台",
     "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917053831077001_42.jpg"
   },
+  "456843": {
+    "epgid": "456843",
+    "name": "樂活頻道",
+    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917053846811460_82.jpg"
+  },
   "456844": {
     "epgid": "456844",
     "name": "玩家頻道",
@@ -1639,10 +1629,20 @@
     "name": "寰宇新聞台",
     "logo": "https://epg.pw/media/images/epg/2026/02/04/20260204045923438501_61.png"
   },
-  "456843": {
-    "epgid": "456843",
-    "name": "樂活頻道",
-    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917053846811460_82.jpg"
+  "434391": {
+    "epgid": "434391",
+    "name": "Pet Club TV",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/PETCLUBTV.png"
+  },
+  "456639": {
+    "epgid": "456639",
+    "name": "寶島文化台",
+    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917034811361784_74.jpg"
+  },
+  "456668": {
+    "epgid": "456668",
+    "name": "寵物頻道",
+    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917035732408986_14.jpg"
   },
   "491": {
     "epgid": "491",
@@ -2394,11 +2394,6 @@
     "name": "NTV7",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LNTV7.png"
   },
-  "369636": {
-    "epgid": "369636",
-    "name": "Astro Ceria HD,Astro Ceria",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
-  },
   "369638": {
     "epgid": "369638",
     "name": "SINAR FM",
@@ -2493,11 +2488,6 @@
     "epgid": "369662",
     "name": "beIN Sports 3",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609084036958516_28.png"
-  },
-  "369663": {
-    "epgid": "369663",
-    "name": "Cartoon Network HD,Cartoon Network",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CARTOONNETWORK.png"
   },
   "369664": {
     "epgid": "369664",
@@ -2718,11 +2708,6 @@
     "epgid": "397399",
     "name": "Astro Football",
     "logo": "https://epg.pw/media/images/epg/2024/10/18/20241018014020330238_34.png"
-  },
-  "397400": {
-    "epgid": "397400",
-    "name": "Astro Badminton",
-    "logo": "https://epg.pw/media/images/epg/2024/10/18/20241018014354440490_31.png"
   },
   "397402": {
     "epgid": "397402",
@@ -3324,14 +3309,29 @@
     "name": "Astro Premier League 3",
     "logo": ""
   },
-  "585529": {
-    "epgid": "585529",
-    "name": "Astro Premier League 3",
-    "logo": ""
-  },
   "590240": {
     "epgid": "590240",
     "name": "Astro Premier League 4",
+    "logo": ""
+  },
+  "369636": {
+    "epgid": "369636",
+    "name": "Astro Ceria HD,Astro Ceria",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
+  },
+  "369663": {
+    "epgid": "369663",
+    "name": "Cartoon Network HD,Cartoon Network",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CARTOONNETWORK.png"
+  },
+  "397400": {
+    "epgid": "397400",
+    "name": "Astro Badminton",
+    "logo": "https://epg.pw/media/images/epg/2024/10/18/20241018014354440490_31.png"
+  },
+  "585529": {
+    "epgid": "585529",
+    "name": "Astro Premier League 3",
     "logo": ""
   },
   "590936": {
@@ -3694,6 +3694,11 @@
     "name": "SONY MAX",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONYMAX.png"
   },
+  "369848": {
+    "epgid": "369848",
+    "name": "Animax (HD)",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ANIMAX.png"
+  },
   "369849": {
     "epgid": "369849",
     "name": "SAB TV",
@@ -3794,10 +3799,25 @@
     "name": "GMA News TV",
     "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129233056350233_48.png"
   },
+  "491166": {
+    "epgid": "491166",
+    "name": "Nick Jr.",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKJR.png"
+  },
   "491167": {
     "epgid": "491167",
     "name": "KTV HD,KTV",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212043013766539_97.png"
+  },
+  "491168": {
+    "epgid": "491168",
+    "name": "GMA Pinoy TV",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16.png"
+  },
+  "491170": {
+    "epgid": "491170",
+    "name": "Nickelodeon Asia HD,Nickelodeon Asia",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKELODEON.png"
   },
   "491172": {
     "epgid": "491172",
@@ -3808,6 +3828,11 @@
     "epgid": "491348",
     "name": "Sun Music",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042042766356_49.png"
+  },
+  "492453": {
+    "epgid": "492453",
+    "name": "TVBS News",
+    "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042603581878_71.png"
   },
   "492456": {
     "epgid": "492456",
@@ -4154,6 +4179,16 @@
     "name": "Deal or No Deal",
     "logo": "https://epg.pw/media/images/epg/2026/01/22/20260122010024242523_66.png"
   },
+  "501125": {
+    "epgid": "501125",
+    "name": "BRTV International",
+    "logo": ""
+  },
+  "501126": {
+    "epgid": "501126",
+    "name": "WION",
+    "logo": ""
+  },
   "501127": {
     "epgid": "501127",
     "name": "ABS-CBN News Channel",
@@ -4272,6 +4307,11 @@
   "522557": {
     "epgid": "522557",
     "name": "Times Now",
+    "logo": ""
+  },
+  "522558": {
+    "epgid": "522558",
+    "name": "Zoom TV",
     "logo": ""
   },
   "522559": {
@@ -4464,645 +4504,615 @@
     "name": "Sun Music",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042042766356_49.png"
   },
-  "594707": {
-    "epgid": "594707",
+  "594967": {
+    "epgid": "594967",
     "name": "ROCK Action (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ROCKACTION.png"
   },
-  "594708": {
-    "epgid": "594708",
+  "594968": {
+    "epgid": "594968",
     "name": "MTV India",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MTV.png"
   },
-  "594709": {
-    "epgid": "594709",
+  "594969": {
+    "epgid": "594969",
     "name": "STAR Plus",
     "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130014728926986_40.png"
   },
-  "594710": {
-    "epgid": "594710",
+  "594970": {
+    "epgid": "594970",
     "name": "TVBS News",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042603581878_71.png"
   },
-  "594711": {
-    "epgid": "594711",
+  "594971": {
+    "epgid": "594971",
     "name": "Lifetime (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LIFETIME.png"
   },
-  "594712": {
-    "epgid": "594712",
+  "594972": {
+    "epgid": "594972",
     "name": "HITS (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HITS.png"
   },
-  "594713": {
-    "epgid": "594713",
+  "594973": {
+    "epgid": "594973",
     "name": "TechStorm (HD)",
     "logo": ""
   },
-  "594714": {
-    "epgid": "594714",
+  "594974": {
+    "epgid": "594974",
     "name": "HITS MOVIES (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MOVIE.png"
   },
-  "594715": {
-    "epgid": "594715",
+  "594975": {
+    "epgid": "594975",
     "name": "HITS NOW (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HITS.png"
   },
-  "594716": {
-    "epgid": "594716",
+  "594976": {
+    "epgid": "594976",
     "name": "AXN (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AXN.png"
   },
-  "594717": {
-    "epgid": "594717",
+  "594977": {
+    "epgid": "594977",
     "name": "ETTV Asia (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
   },
-  "594718": {
-    "epgid": "594718",
+  "594978": {
+    "epgid": "594978",
     "name": "e-Le (HD)",
     "logo": ""
   },
-  "594719": {
-    "epgid": "594719",
+  "594979": {
+    "epgid": "594979",
     "name": "Times Now",
     "logo": ""
   },
-  "594720": {
-    "epgid": "594720",
+  "594980": {
+    "epgid": "594980",
     "name": "Zoom TV",
     "logo": ""
   },
-  "594721": {
-    "epgid": "594721",
+  "594981": {
+    "epgid": "594981",
     "name": "HBO Family (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOFAMILY.png"
   },
-  "594722": {
-    "epgid": "594722",
+  "594982": {
+    "epgid": "594982",
     "name": "MOLA Sport (HD)",
     "logo": ""
   },
-  "594723": {
-    "epgid": "594723",
+  "594983": {
+    "epgid": "594983",
     "name": "BBC Earth (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBCEARTH.png"
   },
-  "594724": {
-    "epgid": "594724",
+  "594984": {
+    "epgid": "594984",
     "name": "(HD) Outdoor Channel",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/OUTDOORCHANNEL.png"
   },
-  "594725": {
-    "epgid": "594725",
+  "594985": {
+    "epgid": "594985",
     "name": "HBO Signature (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOSIGNATURE.png"
   },
-  "594726": {
-    "epgid": "594726",
+  "594986": {
+    "epgid": "594986",
     "name": "Cartoonito (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CARTOONITO.png"
   },
-  "594727": {
-    "epgid": "594727",
+  "594987": {
+    "epgid": "594987",
     "name": "Cartoon Network (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CARTOONNETWORK.png"
   },
-  "594728": {
-    "epgid": "594728",
+  "594988": {
+    "epgid": "594988",
     "name": "SAB TV",
     "logo": ""
   },
-  "594729": {
-    "epgid": "594729",
+  "594989": {
+    "epgid": "594989",
     "name": "BRTV International",
     "logo": ""
   },
-  "594730": {
-    "epgid": "594730",
+  "594990": {
+    "epgid": "594990",
     "name": "Dragon TV Intl",
     "logo": ""
   },
-  "594731": {
-    "epgid": "594731",
+  "594991": {
+    "epgid": "594991",
     "name": "CCTV Entertainment",
     "logo": ""
   },
-  "594732": {
-    "epgid": "594732",
+  "594992": {
+    "epgid": "594992",
     "name": "China Movie Channel",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MOVIE.png"
   },
-  "594733": {
-    "epgid": "594733",
+  "594993": {
+    "epgid": "594993",
     "name": "CNBC Asia (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CNBCASIA.png"
   },
-  "594734": {
-    "epgid": "594734",
+  "594994": {
+    "epgid": "594994",
     "name": "Bloomberg TV (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BLOOMBERGTV.png"
   },
-  "594735": {
-    "epgid": "594735",
+  "594995": {
+    "epgid": "594995",
     "name": "Celestial Movies(HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MOVIE.png"
   },
-  "594736": {
-    "epgid": "594736",
+  "594996": {
+    "epgid": "594996",
     "name": "CCM",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042655872956_65.png"
   },
-  "594737": {
-    "epgid": "594737",
+  "594997": {
+    "epgid": "594997",
     "name": "Adithya TV",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042335528683_39.png"
   },
-  "594738": {
-    "epgid": "594738",
+  "594998": {
+    "epgid": "594998",
     "name": "Sun Music HD",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609102129729789_96.png"
   },
-  "594739": {
-    "epgid": "594739",
+  "594999": {
+    "epgid": "594999",
     "name": "KTV HD",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212043013766539_97.png"
   },
-  "594740": {
-    "epgid": "594740",
+  "595000": {
+    "epgid": "595000",
     "name": "Zee Thirai",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042922084483_28.png"
   },
-  "594741": {
-    "epgid": "594741",
+  "595001": {
+    "epgid": "595001",
     "name": "Colors Tamil HD",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609082645830029_30.png"
   },
-  "594742": {
-    "epgid": "594742",
+  "595002": {
+    "epgid": "595002",
     "name": "Sun TV HD",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609090146766775_54.png"
   },
-  "594743": {
-    "epgid": "594743",
+  "595003": {
+    "epgid": "595003",
     "name": "Drama Channel",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DRAMA.png"
   },
-  "594744": {
-    "epgid": "594744",
+  "595004": {
+    "epgid": "595004",
     "name": "tvN HD",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609081045631403_71.png"
   },
-  "594745": {
-    "epgid": "594745",
+  "595005": {
+    "epgid": "595005",
     "name": "The Filipino Ch (HD)",
     "logo": ""
   },
-  "594746": {
-    "epgid": "594746",
+  "595006": {
+    "epgid": "595006",
     "name": "GMA News TV Intl",
     "logo": ""
   },
-  "594747": {
-    "epgid": "594747",
+  "595007": {
+    "epgid": "595007",
     "name": "SEA Today",
     "logo": ""
   },
-  "594748": {
-    "epgid": "594748",
+  "595008": {
+    "epgid": "595008",
     "name": "Food Network (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FOODNETWORK.png"
   },
-  "594749": {
-    "epgid": "594749",
+  "595009": {
+    "epgid": "595009",
     "name": "ROCK ENT (HD)",
     "logo": ""
   },
-  "594750": {
-    "epgid": "594750",
+  "595010": {
+    "epgid": "595010",
     "name": "AFN (HD)",
     "logo": ""
   },
-  "594751": {
-    "epgid": "594751",
+  "595011": {
+    "epgid": "595011",
     "name": "TRACE Sport Stars HD",
     "logo": "https://epg.pw/media/images/epg/2025/09/19/20250919170156924780_29.png"
   },
-  "594752": {
-    "epgid": "594752",
+  "595012": {
+    "epgid": "595012",
     "name": "TLC (HD)",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609085327368966_31.png"
   },
-  "594753": {
-    "epgid": "594753",
+  "595013": {
+    "epgid": "595013",
     "name": "Hunan International",
     "logo": ""
   },
-  "594754": {
-    "epgid": "594754",
+  "595014": {
+    "epgid": "595014",
     "name": "KBS World (HD)",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609080942280528_38.png"
   },
-  "594755": {
-    "epgid": "594755",
+  "595015": {
+    "epgid": "595015",
     "name": "STAR Gold",
     "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130012415432693_88.png"
   },
-  "594756": {
-    "epgid": "594756",
+  "595016": {
+    "epgid": "595016",
     "name": "Animal Planet (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ANIMALPLANET.png"
   },
-  "594757": {
-    "epgid": "594757",
+  "595017": {
+    "epgid": "595017",
     "name": "Sony MAX",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONYMAX.png"
   },
-  "594758": {
-    "epgid": "594758",
+  "595018": {
+    "epgid": "595018",
     "name": "Pesona HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
   },
-  "594759": {
-    "epgid": "594759",
+  "595019": {
+    "epgid": "595019",
     "name": "CGTN-Documentary",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTNDOCUMENTARY.png"
   },
-  "594760": {
-    "epgid": "594760",
+  "595020": {
+    "epgid": "595020",
     "name": "NHK World Premium HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLDPREMIUM.png"
   },
-  "594761": {
-    "epgid": "594761",
+  "595021": {
+    "epgid": "595021",
     "name": "Jia Le Channel (HD)",
     "logo": ""
   },
-  "594762": {
-    "epgid": "594762",
+  "595022": {
+    "epgid": "595022",
     "name": "Nickelodeon Asia HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKELODEON.png"
   },
-  "594763": {
-    "epgid": "594763",
+  "595023": {
+    "epgid": "595023",
     "name": "Animax (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ANIMAX.png"
   },
-  "594764": {
-    "epgid": "594764",
+  "595024": {
+    "epgid": "595024",
     "name": "Citra Drama (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DRAMA.png"
   },
-  "594765": {
-    "epgid": "594765",
+  "595025": {
+    "epgid": "595025",
     "name": "beIN SPORTS 2 (HD)",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042406293456_76.png"
   },
-  "594766": {
-    "epgid": "594766",
+  "595026": {
+    "epgid": "595026",
     "name": "WION",
     "logo": ""
   },
-  "594767": {
-    "epgid": "594767",
+  "595027": {
+    "epgid": "595027",
     "name": "EUROSPORT (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EUROSPORT.png"
   },
-  "594768": {
-    "epgid": "594768",
+  "595028": {
+    "epgid": "595028",
     "name": "BBC Lifestyle (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBCLIFESTYLE.png"
   },
-  "594769": {
-    "epgid": "594769",
+  "595029": {
+    "epgid": "595029",
     "name": "MTV LIVE HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MTVLIVEHD.png"
   },
-  "594770": {
-    "epgid": "594770",
+  "595030": {
+    "epgid": "595030",
     "name": "GMA Life TV",
     "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129231930209109_68.png"
   },
-  "594771": {
-    "epgid": "594771",
+  "595031": {
+    "epgid": "595031",
     "name": "CM+",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天映.png"
   },
-  "594772": {
-    "epgid": "594772",
+  "595032": {
+    "epgid": "595032",
     "name": "maa movies",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MOVIE.png"
   },
-  "594773": {
-    "epgid": "594773",
+  "595033": {
+    "epgid": "595033",
     "name": "Star Maa",
     "logo": ""
   },
-  "594774": {
-    "epgid": "594774",
+  "595034": {
+    "epgid": "595034",
     "name": "CCTV-4 (HD)",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609093540212401_87.png"
   },
-  "594775": {
-    "epgid": "594775",
+  "595035": {
+    "epgid": "595035",
     "name": "CTI Asia (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
   },
-  "594776": {
-    "epgid": "594776",
+  "595036": {
+    "epgid": "595036",
     "name": "HGTV (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HGTV.png"
   },
-  "594777": {
-    "epgid": "594777",
+  "595037": {
+    "epgid": "595037",
     "name": "Star Bharat",
     "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130020518427329_18.png"
   },
-  "594778": {
-    "epgid": "594778",
+  "595038": {
+    "epgid": "595038",
     "name": "Colors",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042605957464_10.png"
   },
-  "594779": {
-    "epgid": "594779",
+  "595039": {
+    "epgid": "595039",
     "name": "mio Sports",
     "logo": ""
   },
-  "594780": {
-    "epgid": "594780",
+  "595040": {
+    "epgid": "595040",
     "name": "mio Sports 2",
     "logo": ""
   },
-  "594781": {
-    "epgid": "594781",
+  "595041": {
+    "epgid": "595041",
     "name": "TVBS Asia",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042924394028_53.png"
   },
-  "594782": {
-    "epgid": "594782",
+  "595042": {
+    "epgid": "595042",
     "name": "Premier Sports",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/PREMIERSPORTS1.png"
   },
-  "594783": {
-    "epgid": "594783",
+  "595043": {
+    "epgid": "595043",
     "name": "GMA Pinoy TV",
     "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16.png"
   },
-  "594784": {
-    "epgid": "594784",
+  "595044": {
+    "epgid": "595044",
     "name": "Discovery Ch (HD)",
     "logo": ""
   },
-  "594785": {
-    "epgid": "594785",
+  "595045": {
+    "epgid": "595045",
     "name": "Discovery Asia (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DISCOVERYASIA.png"
   },
-  "594786": {
-    "epgid": "594786",
+  "595046": {
+    "epgid": "595046",
     "name": "C+I (HD)",
     "logo": ""
   },
-  "594787": {
-    "epgid": "594787",
+  "595047": {
+    "epgid": "595047",
     "name": "HISTORY (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HISTORY.png"
   },
-  "594788": {
-    "epgid": "594788",
+  "595048": {
+    "epgid": "595048",
     "name": "tvN HD (Mandarin)",
     "logo": ""
   },
-  "594789": {
-    "epgid": "594789",
+  "595049": {
+    "epgid": "595049",
     "name": "beIN SPORTS (HD)",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609081130229297_57.png"
   },
-  "594790": {
-    "epgid": "594790",
+  "595050": {
+    "epgid": "595050",
     "name": "TVB Jade (HD)",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042439684116_76.png"
   },
-  "594791": {
-    "epgid": "594791",
+  "595051": {
+    "epgid": "595051",
     "name": "ONE HD (Mandarin)",
     "logo": ""
   },
-  "594792": {
-    "epgid": "594792",
+  "595052": {
+    "epgid": "595052",
     "name": "now Jelli (HD)",
     "logo": ""
   },
-  "594793": {
-    "epgid": "594793",
+  "595053": {
+    "epgid": "595053",
     "name": "TVB Xing He (HD)",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609093104731072_47.png"
   },
-  "594794": {
-    "epgid": "594794",
+  "595054": {
+    "epgid": "595054",
     "name": "Sky News HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SKYNEWS.png"
   },
-  "594795": {
-    "epgid": "594795",
+  "595055": {
+    "epgid": "595055",
     "name": "CGTN (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png"
   },
-  "594796": {
-    "epgid": "594796",
+  "595056": {
+    "epgid": "595056",
     "name": "NHK World - Japan",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLD.png"
   },
-  "594797": {
-    "epgid": "594797",
+  "595057": {
+    "epgid": "595057",
     "name": "ONE HD (Malay)",
     "logo": ""
   },
-  "594798": {
-    "epgid": "594798",
+  "595058": {
+    "epgid": "595058",
     "name": "Astro Prima HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
   },
-  "594799": {
-    "epgid": "594799",
+  "595059": {
+    "epgid": "595059",
     "name": "Astro Ria HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AH.png"
   },
-  "594800": {
-    "epgid": "594800",
+  "595060": {
+    "epgid": "595060",
     "name": "CNN International",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CNN.png"
   },
-  "594801": {
-    "epgid": "594801",
+  "595061": {
+    "epgid": "595061",
     "name": "ETTV Asia News (HD)",
     "logo": ""
   },
-  "594802": {
-    "epgid": "594802",
+  "595062": {
+    "epgid": "595062",
     "name": "beIN SPORTS 4 (HD)",
     "logo": "https://epg.pw/media/images/epg/2026/01/10/20260110042457228723_89.png"
   },
-  "594803": {
-    "epgid": "594803",
+  "595063": {
+    "epgid": "595063",
     "name": "CINEMAX (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CINEMAX.png"
   },
-  "594804": {
-    "epgid": "594804",
+  "595064": {
+    "epgid": "595064",
     "name": "HBO HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOHD.png"
   },
-  "594805": {
-    "epgid": "594805",
+  "595065": {
+    "epgid": "595065",
     "name": "HBO Hits (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOHITS.png"
   },
-  "594806": {
-    "epgid": "594806",
+  "595066": {
+    "epgid": "595066",
     "name": "BBC News (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBCNEWS.png"
   },
-  "594807": {
-    "epgid": "594807",
+  "595067": {
+    "epgid": "595067",
     "name": "Nick Jr (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKJR.png"
   },
-  "594808": {
-    "epgid": "594808",
+  "595068": {
+    "epgid": "595068",
     "name": "DreamWorks (HD)",
     "logo": "https://epg.pw/media/images/epg/2026/01/10/20260110064546259265_92.png"
   },
-  "594809": {
-    "epgid": "594809",
+  "595069": {
+    "epgid": "595069",
     "name": "ANIPLUS HD",
     "logo": ""
   },
-  "594810": {
-    "epgid": "594810",
+  "595070": {
+    "epgid": "595070",
     "name": "Fight Sports (HD)",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042702948578_27.png"
   },
-  "594811": {
-    "epgid": "594811",
+  "595071": {
+    "epgid": "595071",
     "name": "SPOTV (HD)",
     "logo": ""
   },
-  "594812": {
-    "epgid": "594812",
+  "595072": {
+    "epgid": "595072",
     "name": "SPOTV 2 (HD)",
     "logo": ""
   },
-  "594813": {
-    "epgid": "594813",
+  "595073": {
+    "epgid": "595073",
     "name": "beIN SPORTS 3 (HD)",
     "logo": "https://epg.pw/media/images/epg/2026/03/12/20260312010043416240_30.png"
   },
-  "594814": {
-    "epgid": "594814",
+  "595074": {
+    "epgid": "595074",
     "name": "Sony YAY",
     "logo": ""
   },
-  "594815": {
-    "epgid": "594815",
+  "595075": {
+    "epgid": "595075",
     "name": "Zee Tamil HD",
     "logo": "https://epg.pw/media/images/epg/2024/06/09/20240609082504728100_87.png"
   },
-  "594816": {
-    "epgid": "594816",
+  "595076": {
+    "epgid": "595076",
     "name": "tvN Movies On Demand",
     "logo": ""
   },
-  "594817": {
-    "epgid": "594817",
+  "595077": {
+    "epgid": "595077",
     "name": "SET (HINDI)",
     "logo": ""
   },
-  "594818": {
-    "epgid": "594818",
+  "595078": {
+    "epgid": "595078",
     "name": "Zee TV",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042222390497_98.png"
   },
-  "594819": {
-    "epgid": "594819",
+  "595079": {
+    "epgid": "595079",
     "name": "DW (English)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DW.png"
   },
-  "594820": {
-    "epgid": "594820",
+  "595080": {
+    "epgid": "595080",
     "name": "FOX News Channel HD",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FOXNEWS.png"
   },
-  "594821": {
-    "epgid": "594821",
+  "595081": {
+    "epgid": "595081",
     "name": "ABC Australia",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ABCAUSTRALIA.png"
   },
-  "594822": {
-    "epgid": "594822",
+  "595082": {
+    "epgid": "595082",
     "name": "France 24 (English)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FRANCE24.png"
   },
-  "594823": {
-    "epgid": "594823",
+  "595083": {
+    "epgid": "595083",
     "name": "France 24 (French)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FRANCE24.png"
   },
-  "594824": {
-    "epgid": "594824",
+  "595084": {
+    "epgid": "595084",
     "name": "Phoenix InfoNews",
     "logo": ""
   },
-  "594825": {
-    "epgid": "594825",
+  "595085": {
+    "epgid": "595085",
     "name": "Asianet",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042121372938_89.png"
   },
-  "594826": {
-    "epgid": "594826",
+  "595086": {
+    "epgid": "595086",
     "name": "Asianet Movies",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MOVIE.png"
   },
-  "594827": {
-    "epgid": "594827",
+  "595087": {
+    "epgid": "595087",
     "name": "Vijay TV (HD)",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042518215568_35.png"
   },
-  "594828": {
-    "epgid": "594828",
+  "595088": {
+    "epgid": "595088",
     "name": "CBeebies (HD)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CBEEBIES.png"
-  },
-  "369848": {
-    "epgid": "369848",
-    "name": "Animax (HD)",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ANIMAX.png"
-  },
-  "491168": {
-    "epgid": "491168",
-    "name": "GMA Pinoy TV",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16.png"
-  },
-  "491170": {
-    "epgid": "491170",
-    "name": "Nickelodeon Asia HD,Nickelodeon Asia",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKELODEON.png"
-  },
-  "492453": {
-    "epgid": "492453",
-    "name": "TVBS News",
-    "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042603581878_71.png"
-  },
-  "501125": {
-    "epgid": "501125",
-    "name": "BRTV International",
-    "logo": ""
-  },
-  "522558": {
-    "epgid": "522558",
-    "name": "Zoom TV",
-    "logo": ""
   },
   "593160": {
     "epgid": "593160",
@@ -5118,16 +5128,6 @@
     "epgid": "593162",
     "name": "Travelxp HD",
     "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042319640929_50.png"
-  },
-  "491166": {
-    "epgid": "491166",
-    "name": "Nick Jr.",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKJR.png"
-  },
-  "501126": {
-    "epgid": "501126",
-    "name": "WION",
-    "logo": ""
   },
   "CWIN": {
     "epgid": "CWIN",
@@ -6124,1420 +6124,225 @@
     "name": "noepg",
     "logo": ""
   },
-  "20": {
-    "epgid": "20",
-    "name": "CGTN",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png"
+  "368322": {
+    "epgid": "368322",
+    "name": "PopC",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/POPC.png"
   },
-  "67": {
-    "epgid": "67",
-    "name": "卡酷动画",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/卡酷动画.png"
-  },
-  "75": {
-    "epgid": "75",
-    "name": "中国教育3台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中国教育3.png"
-  },
-  "334": {
-    "epgid": "334",
-    "name": "天津文艺",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津文艺.png"
-  },
-  "335": {
-    "epgid": "335",
-    "name": "天津影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津影视.png"
-  },
-  "336": {
-    "epgid": "336",
-    "name": "天津都市频道,天津都市",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津都市.png"
-  },
-  "337": {
-    "epgid": "337",
-    "name": "天津体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天津体育.png"
-  },
-  "348": {
-    "epgid": "348",
-    "name": "优漫卡通",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/优漫卡通.png"
-  },
-  "728": {
-    "epgid": "728",
-    "name": "山东齐鲁",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东齐鲁.png"
-  },
-  "729": {
-    "epgid": "729",
-    "name": "山东体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东体育.png"
-  },
-  "734": {
-    "epgid": "734",
-    "name": "山东综艺",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东综艺.png"
-  },
-  "735": {
-    "epgid": "735",
-    "name": "山东生活",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/山东生活.png"
-  },
-  "892": {
-    "epgid": "892",
-    "name": "广西综艺",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广西综艺.png"
-  },
-  "893": {
-    "epgid": "893",
-    "name": "广西都市",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广西都市.png"
-  },
-  "895": {
-    "epgid": "895",
-    "name": "广西影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广西影视.png"
-  },
-  "897": {
-    "epgid": "897",
-    "name": "广西新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广西新闻.png"
-  },
-  "932": {
-    "epgid": "932",
-    "name": "云南娱乐",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云南娱乐.png"
-  },
-  "934": {
-    "epgid": "934",
-    "name": "云南影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/云南影视.png"
-  },
-  "1173": {
-    "epgid": "1173",
-    "name": "北京纪实",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/北京纪实.png"
-  },
-  "1174": {
-    "epgid": "1174",
-    "name": "BTV文艺",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV文艺.png"
-  },
-  "1176": {
-    "epgid": "1176",
-    "name": "BTV影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV影视.png"
-  },
-  "1177": {
-    "epgid": "1177",
-    "name": "BTV财经",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV财经.png"
-  },
-  "1178": {
-    "epgid": "1178",
-    "name": "BTV体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV体育.png"
-  },
-  "1179": {
-    "epgid": "1179",
-    "name": "BTV生活",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV生活.png"
-  },
-  "1181": {
-    "epgid": "1181",
-    "name": "BTV新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BTV新闻.png"
-  },
-  "1185": {
-    "epgid": "1185",
-    "name": "内蒙蒙语卫视",
+  "368323": {
+    "epgid": "368323",
+    "name": "娛樂新聞台",
     "logo": ""
   },
-  "1186": {
-    "epgid": "1186",
-    "name": "内蒙新闻综合",
+  "368325": {
+    "epgid": "368325",
+    "name": "千禧經典台",
     "logo": ""
   },
-  "1187": {
-    "epgid": "1187",
-    "name": "内蒙经济生活",
-    "logo": ""
-  },
-  "1188": {
-    "epgid": "1188",
-    "name": "内蒙文体娱乐",
-    "logo": ""
-  },
-  "1189": {
-    "epgid": "1189",
-    "name": "内蒙农牧",
-    "logo": ""
-  },
-  "1190": {
-    "epgid": "1190",
-    "name": "内蒙少儿",
-    "logo": ""
-  },
-  "1258": {
-    "epgid": "1258",
-    "name": "东方财经",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方财经.png"
-  },
-  "1263": {
-    "epgid": "1263",
-    "name": "新视觉",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/新视觉.png"
-  },
-  "1273": {
-    "epgid": "1273",
-    "name": "法治天地",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/法治天地.png"
-  },
-  "1274": {
-    "epgid": "1274",
-    "name": "金色",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金色.png"
-  },
-  "1276": {
-    "epgid": "1276",
-    "name": "全纪实",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/全纪实.png"
-  },
-  "1277": {
-    "epgid": "1277",
-    "name": "欢笑剧场",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/欢笑剧场.png"
-  },
-  "1279": {
-    "epgid": "1279",
-    "name": "动漫秀场",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/动漫秀场.png"
-  },
-  "1281": {
-    "epgid": "1281",
-    "name": "生活时尚",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/生活时尚.png"
-  },
-  "1282": {
-    "epgid": "1282",
-    "name": "都市剧场",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/都市剧场.png"
-  },
-  "1283": {
-    "epgid": "1283",
-    "name": "游戏风云",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/游戏风云.png"
-  },
-  "1284": {
-    "epgid": "1284",
-    "name": "上视新闻频道,上视新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海新闻综合.png"
-  },
-  "1285": {
-    "epgid": "1285",
-    "name": "第一财经",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/第一财经.png"
-  },
-  "1286": {
-    "epgid": "1286",
-    "name": "东方影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东方影视.png"
-  },
-  "1287": {
-    "epgid": "1287",
-    "name": "五星体育频道,五星体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/上海五星体育.png"
-  },
-  "1293": {
-    "epgid": "1293",
-    "name": "中国交通频道,中国交通",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中国交通.png"
-  },
-  "1324": {
-    "epgid": "1324",
-    "name": "金鹰纪实",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/金鹰纪实.png"
-  },
-  "1353": {
-    "epgid": "1353",
-    "name": "SCTV2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV2.png"
-  },
-  "1354": {
-    "epgid": "1354",
-    "name": "SCTV3",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV3.png"
-  },
-  "1355": {
-    "epgid": "1355",
-    "name": "SCTV4",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV4.png"
-  },
-  "1356": {
-    "epgid": "1356",
-    "name": "SCTV5",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV5.png"
-  },
-  "1359": {
-    "epgid": "1359",
-    "name": "峨嵋电影",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/峨嵋电影.png"
-  },
-  "1361": {
-    "epgid": "1361",
-    "name": "SCTV8",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SCTV8.png"
-  },
-  "1363": {
-    "epgid": "1363",
-    "name": "CDTV1",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV1.png"
-  },
-  "1364": {
-    "epgid": "1364",
-    "name": "CDTV2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV2.png"
-  },
-  "1365": {
-    "epgid": "1365",
-    "name": "CDTV3",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV3.png"
-  },
-  "1366": {
-    "epgid": "1366",
-    "name": "CDTV4",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV4.png"
-  },
-  "1367": {
-    "epgid": "1367",
-    "name": "CDTV5",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV5.png"
-  },
-  "1368": {
-    "epgid": "1368",
-    "name": "CDTV6",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CDTV6.png"
-  },
-  "1434": {
-    "epgid": "1434",
-    "name": "嘉佳卡通",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/嘉佳卡通.png"
-  },
-  "1436": {
-    "epgid": "1436",
-    "name": "广东体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东体育.png"
-  },
-  "1439": {
-    "epgid": "1439",
-    "name": "广东新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东新闻.png"
-  },
-  "1638": {
-    "epgid": "1638",
-    "name": "求索科学",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/求索科学.png"
-  },
-  "1640": {
-    "epgid": "1640",
-    "name": "求索动物",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/求索动物.png"
-  },
-  "1759": {
-    "epgid": "1759",
-    "name": "珠江频道,珠江",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/珠江.png"
-  },
-  "1857": {
-    "epgid": "1857",
-    "name": "魅力足球",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/魅力足球.png"
-  },
-  "1865": {
-    "epgid": "1865",
-    "name": "广东影视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东影视.png"
-  },
-  "1866": {
-    "epgid": "1866",
-    "name": "广东综艺",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东综艺.png"
-  },
-  "1868": {
-    "epgid": "1868",
-    "name": "广东少儿",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/广东少儿.png"
-  },
-  "120": {
-    "epgid": "120",
-    "name": "翡翠台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/翡翠.png"
-  },
-  "121": {
-    "epgid": "121",
-    "name": "明珠台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/明珠.png"
-  },
-  "122": {
-    "epgid": "122",
-    "name": "TVB经典台",
-    "logo": ""
-  },
-  "123": {
-    "epgid": "123",
-    "name": "无线新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/无线新闻.png"
-  },
-  "132": {
-    "epgid": "132",
-    "name": "美亚高清电影台",
-    "logo": ""
-  },
-  "157": {
-    "epgid": "157",
-    "name": "NHKWorld",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLD.png"
-  },
-  "164": {
-    "epgid": "164",
-    "name": "now财经台",
-    "logo": ""
-  },
-  "187": {
-    "epgid": "187",
-    "name": "ViuTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/VIUTV.png"
-  },
-  "190": {
-    "epgid": "190",
-    "name": "J2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/J2.png"
-  },
-  "194": {
-    "epgid": "194",
-    "name": "MEZZOLIVEHD,MEZZOLIVE",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MEZZOLIVEHD.png"
-  },
-  "199": {
-    "epgid": "199",
-    "name": "Lifetime",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LIFETIME.png"
-  },
-  "214": {
-    "epgid": "214",
-    "name": "公视2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/公视2.png"
-  },
-  "217": {
-    "epgid": "217",
-    "name": "华视新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华视新闻.png"
-  },
-  "218": {
-    "epgid": "218",
-    "name": "GoodTV2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GOODTV2.png"
-  },
-  "222": {
-    "epgid": "222",
-    "name": "壹电视综合台",
-    "logo": ""
-  },
-  "223": {
-    "epgid": "223",
-    "name": "壹电视电影台",
-    "logo": ""
-  },
-  "226": {
-    "epgid": "226",
-    "name": "BBCWorldNews",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBCWORLDNEWS.png"
-  },
-  "229": {
-    "epgid": "229",
-    "name": "BBC",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBC.png"
-  },
-  "230": {
-    "epgid": "230",
-    "name": "CN卡通频道,CN卡通",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CN卡通.png"
-  },
-  "232": {
-    "epgid": "232",
-    "name": "CNBCHongKong",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CNBCHONGKONG.png"
-  },
-  "234": {
-    "epgid": "234",
-    "name": "FashionTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FASHIONTV.png"
-  },
-  "244": {
-    "epgid": "244",
-    "name": "DW",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DW.png"
-  },
-  "245": {
-    "epgid": "245",
-    "name": "TV5Monde",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TV5MONDE.png"
-  },
-  "247": {
-    "epgid": "247",
-    "name": "france24",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FRANCE24.png"
-  },
-  "249": {
-    "epgid": "249",
-    "name": "SkyNews",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SKYNEWS.png"
-  },
-  "267": {
-    "epgid": "267",
-    "name": "天映经典",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天映经典.png"
-  },
-  "276": {
-    "epgid": "276",
-    "name": "TFC",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TFC.png"
-  },
-  "287": {
-    "epgid": "287",
-    "name": "cinemaworld",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CINEMAWORLD.png"
-  },
-  "310": {
-    "epgid": "310",
-    "name": "TraceSports",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TRACESPORTS.png"
-  },
-  "311": {
-    "epgid": "311",
-    "name": "Outdoor",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/OUTDOOR.png"
-  },
-  "321": {
-    "epgid": "321",
-    "name": "HITS",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HITS.png"
-  },
-  "1446": {
-    "epgid": "1446",
-    "name": "CNN",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CNN.png"
-  },
-  "1447": {
-    "epgid": "1447",
-    "name": "民视无线台",
-    "logo": ""
-  },
-  "1449": {
-    "epgid": "1449",
-    "name": "台视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/台视.png"
-  },
-  "1450": {
-    "epgid": "1450",
-    "name": "大爱一台",
-    "logo": ""
-  },
-  "1451": {
-    "epgid": "1451",
-    "name": "中视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中视.png"
-  },
-  "1452": {
-    "epgid": "1452",
-    "name": "人间卫视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/人间卫视.png"
-  },
-  "1453": {
-    "epgid": "1453",
-    "name": "华视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华视.png"
-  },
-  "1454": {
-    "epgid": "1454",
-    "name": "公视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/公视.png"
-  },
-  "1456": {
-    "epgid": "1456",
-    "name": "GoodTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GOODTV.png"
-  },
-  "1457": {
-    "epgid": "1457",
-    "name": "原住民频道,原住民",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/原住民.png"
-  },
-  "1458": {
-    "epgid": "1458",
-    "name": "客家电视台,客家",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/客家.png"
-  },
-  "1460": {
-    "epgid": "1460",
-    "name": "Discovery",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DISCOVERY.png"
-  },
-  "1461": {
-    "epgid": "1461",
-    "name": "TLC旅游生活频道,TLC旅游生活",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TLC旅游生活.png"
-  },
-  "1462": {
-    "epgid": "1462",
-    "name": "动物星球",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/动物星球.png"
-  },
-  "1464": {
-    "epgid": "1464",
-    "name": "MOMO亲子台",
-    "logo": ""
-  },
-  "1465": {
-    "epgid": "1465",
-    "name": "东森幼幼台",
-    "logo": ""
-  },
-  "1466": {
-    "epgid": "1466",
-    "name": "纬来综合台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/纬来综合.png"
-  },
-  "1467": {
-    "epgid": "1467",
-    "name": "八大第一台",
-    "logo": "https://epg.pw/media/images/epg/2025/09/17/20250917031712852695_68.jpg"
-  },
-  "1468": {
-    "epgid": "1468",
-    "name": "八大综合台",
-    "logo": ""
-  },
-  "1469": {
-    "epgid": "1469",
-    "name": "三立台湾台",
-    "logo": ""
-  },
-  "1470": {
-    "epgid": "1470",
-    "name": "三立都会台",
-    "logo": ""
-  },
-  "1472": {
-    "epgid": "1472",
-    "name": "东森综合台",
-    "logo": ""
-  },
-  "1473": {
-    "epgid": "1473",
-    "name": "东森超视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/东森超视.png"
-  },
-  "1476": {
-    "epgid": "1476",
-    "name": "中天综合台",
-    "logo": ""
-  },
-  "1478": {
-    "epgid": "1478",
-    "name": "年代MUCH",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/年代MUCH.png"
-  },
-  "1479": {
-    "epgid": "1479",
-    "name": "中天娱乐台",
-    "logo": ""
-  },
-  "1480": {
-    "epgid": "1480",
-    "name": "东森戏剧台",
-    "logo": ""
-  },
-  "1481": {
-    "epgid": "1481",
-    "name": "八大戏剧台",
-    "logo": ""
-  },
-  "1482": {
-    "epgid": "1482",
-    "name": "TVBS欢乐台",
-    "logo": ""
-  },
-  "1483": {
-    "epgid": "1483",
-    "name": "纬来戏剧台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/纬来戏剧.png"
-  },
-  "1484": {
-    "epgid": "1484",
-    "name": "高点综合台",
-    "logo": ""
-  },
-  "1485": {
-    "epgid": "1485",
-    "name": "JET综合台",
-    "logo": ""
-  },
-  "1489": {
-    "epgid": "1489",
-    "name": "壹电视新闻台",
-    "logo": ""
-  },
-  "1490": {
-    "epgid": "1490",
-    "name": "年代新闻台",
-    "logo": ""
-  },
-  "1491": {
-    "epgid": "1491",
-    "name": "东森新闻台",
-    "logo": ""
-  },
-  "1493": {
-    "epgid": "1493",
-    "name": "民视新闻台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/民视新闻.png"
-  },
-  "1494": {
-    "epgid": "1494",
-    "name": "三立新闻台",
-    "logo": ""
-  },
-  "1495": {
-    "epgid": "1495",
-    "name": "TVBS新闻台",
-    "logo": ""
-  },
-  "1496": {
-    "epgid": "1496",
-    "name": "TVBS",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBS.png"
-  },
-  "1497": {
-    "epgid": "1497",
-    "name": "东森财经新闻台",
-    "logo": ""
-  },
-  "1498": {
-    "epgid": "1498",
-    "name": "非凡新闻台",
-    "logo": ""
-  },
-  "1502": {
-    "epgid": "1502",
-    "name": "东森电影台",
-    "logo": ""
-  },
-  "1503": {
-    "epgid": "1503",
-    "name": "纬来电影台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/纬来电影.png"
-  },
-  "1504": {
-    "epgid": "1504",
-    "name": "LSTime电影台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LSTIME电影.png"
-  },
-  "1505": {
-    "epgid": "1505",
-    "name": "HBO",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBO.png"
-  },
-  "1506": {
-    "epgid": "1506",
-    "name": "东森洋片台",
-    "logo": ""
-  },
-  "1507": {
-    "epgid": "1507",
-    "name": "AXN",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AXN.png"
-  },
-  "1508": {
-    "epgid": "1508",
-    "name": "好莱坞电影台",
-    "logo": ""
-  },
-  "1511": {
-    "epgid": "1511",
-    "name": "CINEMAX",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CINEMAX.png"
-  },
-  "1512": {
-    "epgid": "1512",
-    "name": "纬来体育台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/纬来体育.png"
-  },
-  "1517": {
-    "epgid": "1517",
-    "name": "纬来日本台",
-    "logo": ""
-  },
-  "1518": {
-    "epgid": "1518",
-    "name": "国兴卫视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/国兴卫视.png"
-  },
-  "1520": {
-    "epgid": "1520",
-    "name": "靖天综合台",
-    "logo": ""
-  },
-  "1521": {
-    "epgid": "1521",
-    "name": "靖天资讯台",
-    "logo": ""
-  },
-  "1522": {
-    "epgid": "1522",
-    "name": "信吉电视台,信吉",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信吉.png"
-  },
-  "1523": {
-    "epgid": "1523",
-    "name": "靖洋戏剧台",
-    "logo": ""
-  },
-  "1526": {
-    "epgid": "1526",
-    "name": "冠军电视台,冠军",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/冠军.png"
-  },
-  "1527": {
-    "epgid": "1527",
-    "name": "台湾艺术台",
-    "logo": ""
-  },
-  "1528": {
-    "epgid": "1528",
-    "name": "全大电视台,全大",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/全大.png"
-  },
-  "1529": {
-    "epgid": "1529",
-    "name": "非凡商业台",
-    "logo": ""
-  },
-  "1530": {
-    "epgid": "1530",
-    "name": "三立财经新闻台",
-    "logo": ""
-  },
-  "1532": {
-    "epgid": "1532",
-    "name": "运通财经",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/运通财经.png"
-  },
-  "1533": {
-    "epgid": "1533",
-    "name": "SBN全球财经台",
-    "logo": ""
-  },
-  "1534": {
-    "epgid": "1534",
-    "name": "诚心电视台,诚心",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/诚心.png"
-  },
-  "1536": {
-    "epgid": "1536",
-    "name": "MTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MTV.png"
-  },
-  "1537": {
-    "epgid": "1537",
-    "name": "靖天映画",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖天映画.png"
-  },
-  "1538": {
-    "epgid": "1538",
-    "name": "海豚综合台",
-    "logo": ""
-  },
-  "1539": {
-    "epgid": "1539",
-    "name": "霹雳台湾台",
-    "logo": ""
-  },
-  "1540": {
-    "epgid": "1540",
-    "name": "十方法界",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/十方法界.png"
-  },
-  "1541": {
-    "epgid": "1541",
-    "name": "信大频道,信大",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/信大.png"
-  },
-  "1542": {
-    "epgid": "1542",
-    "name": "华藏卫视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华藏卫视.png"
-  },
-  "1543": {
-    "epgid": "1543",
-    "name": "Z频道,Z",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/Z.png"
-  },
-  "1544": {
-    "epgid": "1544",
-    "name": "佛卫慈悲台",
-    "logo": ""
-  },
-  "1547": {
-    "epgid": "1547",
-    "name": "天良综合台",
-    "logo": ""
-  },
-  "1548": {
-    "epgid": "1548",
-    "name": "正德电视台,正德",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/正德.png"
-  },
-  "1551": {
-    "epgid": "1551",
-    "name": "高点育乐台",
-    "logo": ""
-  },
-  "1552": {
-    "epgid": "1552",
-    "name": "冠军梦想台",
-    "logo": ""
-  },
-  "1554": {
-    "epgid": "1554",
-    "name": "八大娱乐台",
-    "logo": ""
-  },
-  "1555": {
-    "epgid": "1555",
-    "name": "大立电视台,大立",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/大立.png"
-  },
-  "1560": {
-    "epgid": "1560",
-    "name": "ChannelNewsAsia",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHANNELNEWSASIA.png"
-  },
-  "1561": {
-    "epgid": "1561",
-    "name": "BloombergTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BLOOMBERGTV.png"
-  },
-  "1562": {
-    "epgid": "1562",
-    "name": "ArirangTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ARIRANGTV.png"
-  },
-  "1563": {
-    "epgid": "1563",
-    "name": "大爱二台",
-    "logo": ""
-  },
-  "1564": {
-    "epgid": "1564",
-    "name": "台视新闻台",
-    "logo": ""
-  },
-  "1565": {
-    "epgid": "1565",
-    "name": "台视财经台",
-    "logo": ""
-  },
-  "1566": {
-    "epgid": "1566",
-    "name": "台视综合台",
-    "logo": ""
-  },
-  "1568": {
-    "epgid": "1568",
-    "name": "BBCLifestyle",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBCLIFESTYLE.png"
-  },
-  "1569": {
-    "epgid": "1569",
-    "name": "DREAMWORKS",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DREAMWORKS.png"
-  },
-  "1570": {
-    "epgid": "1570",
-    "name": "WarnerTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/WARNERTV.png"
-  },
-  "1571": {
-    "epgid": "1571",
-    "name": "靖天欢乐台",
-    "logo": ""
-  },
-  "1572": {
-    "epgid": "1572",
-    "name": "靖天育乐台",
-    "logo": ""
-  },
-  "1573": {
-    "epgid": "1573",
-    "name": "HBOHD,HBO",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOHD.png"
-  },
-  "1574": {
-    "epgid": "1574",
-    "name": "HBOHits",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOHITS.png"
-  },
-  "1575": {
-    "epgid": "1575",
-    "name": "HBOSignature",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOSIGNATURE.png"
-  },
-  "1576": {
-    "epgid": "1576",
-    "name": "HBOFamily",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HBOFAMILY.png"
-  },
-  "1577": {
-    "epgid": "1577",
-    "name": "BlueAntEntertainment",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BLUEANTENTERTAINMENT.png"
-  },
-  "1578": {
-    "epgid": "1578",
-    "name": "靖天日本台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖天日本.png"
-  },
-  "1579": {
-    "epgid": "1579",
-    "name": "FoodNetwork美食台",
-    "logo": ""
-  },
-  "1580": {
-    "epgid": "1580",
+  "368326": {
+    "epgid": "368326",
     "name": "tvN",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVN.png"
   },
-  "1582": {
-    "epgid": "1582",
-    "name": "韩国娱乐台KMTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/韩国娱乐台KMTV.png"
+  "368327": {
+    "epgid": "368327",
+    "name": "半島電視台英語頻道",
+    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128185426183255_39.png"
   },
-  "1585": {
-    "epgid": "1585",
-    "name": "Discovery科学",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DISCOVERY科学.png"
-  },
-  "1586": {
-    "epgid": "1586",
-    "name": "DiscoveryAsia",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DISCOVERYASIA.png"
-  },
-  "1588": {
-    "epgid": "1588",
-    "name": "TravelChannel",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TRAVELCHANNEL.png"
-  },
-  "1589": {
-    "epgid": "1589",
-    "name": "亚洲美食频道,亚洲美食",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/亚洲美食.png"
-  },
-  "1590": {
-    "epgid": "1590",
-    "name": "DMAX",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DMAX.png"
-  },
-  "1591": {
-    "epgid": "1591",
-    "name": "寰宇新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/寰宇新闻.png"
-  },
-  "1592": {
-    "epgid": "1592",
-    "name": "亚洲旅游台",
+  "368328": {
+    "epgid": "368328",
+    "name": "myTV SUPER直播足球4台",
     "logo": ""
   },
-  "1593": {
-    "epgid": "1593",
-    "name": "梅迪奇艺术",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/梅迪奇艺术.png"
-  },
-  "1594": {
-    "epgid": "1594",
-    "name": "博斯运动二台",
+  "368330": {
+    "epgid": "368330",
+    "name": "中國電影頻道",
     "logo": ""
   },
-  "1595": {
-    "epgid": "1595",
-    "name": "博斯网球台",
+  "368332": {
+    "epgid": "368332",
+    "name": "ROCK綜藝娛樂",
     "logo": ""
   },
-  "1596": {
-    "epgid": "1596",
-    "name": "博斯无限台",
+  "368334": {
+    "epgid": "368334",
+    "name": "myTV SUPER 18台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYTVSUPER18.png"
+  },
+  "368335": {
+    "epgid": "368335",
+    "name": "亞洲劇台",
     "logo": ""
   },
-  "1597": {
-    "epgid": "1597",
-    "name": "博斯高球1台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/博斯高球1.png"
+  "368337": {
+    "epgid": "368337",
+    "name": "NHK World-Japan",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLD.png"
   },
-  "1598": {
-    "epgid": "1598",
-    "name": "博斯高球2台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/博斯高球2.png"
+  "368339": {
+    "epgid": "368339",
+    "name": "Thrill",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/THRILL.png"
   },
-  "1599": {
-    "epgid": "1599",
-    "name": "博斯魅力网",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/博斯魅力网.png"
+  "368340": {
+    "epgid": "368340",
+    "name": "東方衛視國際頻道",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129153959826528_66.png"
   },
-  "1600": {
-    "epgid": "1600",
-    "name": "博斯运动一台",
+  "368342": {
+    "epgid": "368342",
+    "name": "France 24",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FRANCE24.png"
+  },
+  "368344": {
+    "epgid": "368344",
+    "name": "華語劇台",
     "logo": ""
   },
-  "1601": {
-    "epgid": "1601",
-    "name": "博斯无限二台",
+  "368345": {
+    "epgid": "368345",
+    "name": "myTV SUPER直播足球3台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYTVSUPER.png"
+  },
+  "368346": {
+    "epgid": "368346",
+    "name": "CGTN (中國環球電視網)英語頻道",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png"
+  },
+  "368347": {
+    "epgid": "368347",
+    "name": "CGTN (中國環球電視網)記錄頻道",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png"
+  },
+  "368348": {
+    "epgid": "368348",
+    "name": "美亞電影台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美亚电影.png"
+  },
+  "368350": {
+    "epgid": "368350",
+    "name": "KIX",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KIX.png"
+  },
+  "368351": {
+    "epgid": "368351",
+    "name": "黃金華劇台",
     "logo": ""
   },
-  "1603": {
-    "epgid": "1603",
-    "name": "Euronews",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EURONEWS.png"
-  },
-  "1604": {
-    "epgid": "1604",
-    "name": "Nickelodeon",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKELODEON.png"
-  },
-  "1605": {
-    "epgid": "1605",
-    "name": "NickJr.",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKJR.png"
-  },
-  "1606": {
-    "epgid": "1606",
-    "name": "达文西频道,达文西",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/达文西.png"
-  },
-  "1607": {
-    "epgid": "1607",
-    "name": "CBeebies",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CBEEBIES.png"
-  },
-  "1609": {
-    "epgid": "1609",
-    "name": "BBCEarth",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/BBCEARTH.png"
-  },
-  "1611": {
-    "epgid": "1611",
-    "name": "靖洋卡通台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖洋卡通.png"
-  },
-  "1612": {
-    "epgid": "1612",
-    "name": "靖天卡通台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖天卡通.png"
-  },
-  "1637": {
-    "epgid": "1637",
-    "name": "三立综合台",
+  "368353": {
+    "epgid": "368353",
+    "name": "戲曲台",
     "logo": ""
   },
-  "1736": {
-    "epgid": "1736",
-    "name": "ABCAustralia",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ABCAUSTRALIA.png"
+  "368355": {
+    "epgid": "368355",
+    "name": "Love Nature HD,Love Nature",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LOVENATURE.png"
   },
-  "1745": {
-    "epgid": "1745",
-    "name": "NHKWorldPremium",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLDPREMIUM.png"
-  },
-  "1760": {
-    "epgid": "1760",
-    "name": "龙华偶像",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华偶像.png"
-  },
-  "1761": {
-    "epgid": "1761",
-    "name": "龙华戏剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华戏剧.png"
-  },
-  "1762": {
-    "epgid": "1762",
-    "name": "龙华电影",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华电影.png"
-  },
-  "1764": {
-    "epgid": "1764",
-    "name": "龙华经典",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华经典.png"
-  },
-  "1765": {
-    "epgid": "1765",
-    "name": "龙华影剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华影剧.png"
-  },
-  "1766": {
-    "epgid": "1766",
-    "name": "龙华洋片",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华洋片.png"
-  },
-  "1767": {
-    "epgid": "1767",
-    "name": "民视第一台",
-    "logo": ""
-  },
-  "1768": {
-    "epgid": "1768",
-    "name": "民视台湾台",
-    "logo": ""
-  },
-  "1769": {
-    "epgid": "1769",
-    "name": "民视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/民视.png"
-  },
-  "1770": {
-    "epgid": "1770",
-    "name": "中视菁采台",
-    "logo": ""
-  },
-  "1772": {
-    "epgid": "1772",
-    "name": "TVBS精采台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBS精采.png"
-  },
-  "1778": {
-    "epgid": "1778",
-    "name": "华艺中文",
-    "logo": ""
-  },
-  "1779": {
-    "epgid": "1779",
-    "name": "TRACEUrban",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TRACEURBAN.png"
-  },
-  "1783": {
-    "epgid": "1783",
-    "name": "History",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/HISTORY.png"
-  },
-  "1786": {
-    "epgid": "1786",
-    "name": "SMART知识频道,SMART知识",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SMART知识.png"
-  },
-  "1790": {
-    "epgid": "1790",
-    "name": "靖天戏剧台",
-    "logo": ""
-  },
-  "1791": {
-    "epgid": "1791",
-    "name": "靖天电影台",
-    "logo": ""
-  },
-  "1792": {
-    "epgid": "1792",
-    "name": "AMC",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/AMC.png"
-  },
-  "1797": {
-    "epgid": "1797",
-    "name": "中视经典",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中视经典.png"
-  },
-  "1801": {
-    "epgid": "1801",
-    "name": "中视新闻",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/中视新闻.png"
-  },
-  "1803": {
-    "epgid": "1803",
-    "name": "CI",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CI.png"
-  },
-  "1804": {
-    "epgid": "1804",
-    "name": "cnex",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CNEX.png"
-  },
-  "1805": {
-    "epgid": "1805",
-    "name": "采昌影剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/采昌影剧.png"
-  },
-  "1806": {
-    "epgid": "1806",
-    "name": "智林体育",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/智林体育.png"
-  },
-  "1807": {
-    "epgid": "1807",
-    "name": "aljazeera",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ALJAZEERA.png"
-  },
-  "1808": {
-    "epgid": "1808",
-    "name": "影迷数位纪实",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/影迷数位纪实.png"
-  },
-  "1809": {
-    "epgid": "1809",
-    "name": "影迷数位电影",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/影迷数位电影.png"
-  },
-  "1810": {
-    "epgid": "1810",
-    "name": "ELTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ELTV.png"
-  },
-  "1811": {
-    "epgid": "1811",
-    "name": "靖天国际",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/靖天国际.png"
-  },
-  "1812": {
-    "epgid": "1812",
-    "name": "龙华动画",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/龙华动画.png"
-  },
-  "1813": {
-    "epgid": "1813",
-    "name": "MTV综合",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MTV综合.png"
-  },
-  "1815": {
-    "epgid": "1815",
-    "name": "爱尔达体育2",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱尔达体育2.png"
-  },
-  "1816": {
-    "epgid": "1816",
-    "name": "LUXETV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LUXETV.png"
-  },
-  "1817": {
-    "epgid": "1817",
-    "name": "rollor",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ROLLOR.png"
-  },
-  "1818": {
-    "epgid": "1818",
-    "name": "亚洲综合",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/亚洲综合.png"
-  },
-  "1819": {
-    "epgid": "1819",
-    "name": "寰宇HD综合",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/寰宇HD综合.png"
-  },
-  "1820": {
-    "epgid": "1820",
-    "name": "纬来精采",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/纬来精采.png"
-  },
-  "1821": {
-    "epgid": "1821",
-    "name": "Ettoday",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ETTODAY.png"
-  },
-  "1822": {
-    "epgid": "1822",
-    "name": "八大优",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/八大优.png"
-  },
-  "1823": {
-    "epgid": "1823",
-    "name": "台湾戏剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/台湾戏剧.png"
-  },
-  "1824": {
-    "epgid": "1824",
-    "name": "爱尔达影剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱尔达影剧.png"
-  },
-  "1827": {
-    "epgid": "1827",
-    "name": "寰宇财经",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/寰宇财经.png"
-  },
-  "1828": {
-    "epgid": "1828",
-    "name": "CatchPlay电影",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CATCHPLAY电影.png"
-  },
-  "1829": {
-    "epgid": "1829",
-    "name": "MyCinemaEurope",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYCINEMAEUROPE.png"
-  },
-  "1832": {
-    "epgid": "1832",
-    "name": "爱尔达体育1",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱尔达体育1.png"
-  },
-  "1833": {
-    "epgid": "1833",
-    "name": "爱尔达体育3",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱尔达体育3.png"
-  },
-  "1836": {
-    "epgid": "1836",
-    "name": "美食星球",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美食星球.png"
-  },
-  "1837": {
-    "epgid": "1837",
-    "name": "EYE旅游",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EYE旅游.png"
-  },
-  "1838": {
-    "epgid": "1838",
-    "name": "爱尔达综合",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/爱尔达综合.png"
-  },
-  "1840": {
-    "epgid": "1840",
-    "name": "三立戏剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/三立戏剧.png"
-  },
-  "1841": {
-    "epgid": "1841",
-    "name": "EYE戏剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EYE戏剧.png"
-  },
-  "1842": {
-    "epgid": "1842",
-    "name": "曼迪日本",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/曼迪日本.png"
-  },
-  "1845": {
-    "epgid": "1845",
-    "name": "华艺影剧",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/华艺影剧.png"
-  },
-  "1846": {
-    "epgid": "1846",
-    "name": "唯心电视",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/唯心电视.png"
-  },
-  "1853": {
-    "epgid": "1853",
-    "name": "Animax",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ANIMAX.png"
-  },
-  "1870": {
-    "epgid": "1870",
-    "name": "globaltrekker",
+  "368356": {
+    "epgid": "368356",
+    "name": "Global Trekker",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GLOBALTREKKER.png"
+  },
+  "368357": {
+    "epgid": "368357",
+    "name": "無線衛星亞洲台",
+    "logo": ""
+  },
+  "368358": {
+    "epgid": "368358",
+    "name": "黃金翡翠台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/翡翠.png"
+  },
+  "368359": {
+    "epgid": "368359",
+    "name": "無綫新聞台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/无线新闻.png"
+  },
+  "368361": {
+    "epgid": "368361",
+    "name": "TVB Plus",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBPLUS.png"
+  },
+  "368362": {
+    "epgid": "368362",
+    "name": "ROCK Action",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ROCKACTION.png"
+  },
+  "368363": {
+    "epgid": "368363",
+    "name": "無線衛星新聞台",
+    "logo": ""
+  },
+  "368364": {
+    "epgid": "368364",
+    "name": "Love Nature 4K",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LOVENATURE4K.png"
+  },
+  "368366": {
+    "epgid": "368366",
+    "name": "翡翠台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/翡翠.png"
+  },
+  "368368": {
+    "epgid": "368368",
+    "name": "ZooMoo",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ZOOMOO.png"
+  },
+  "368369": {
+    "epgid": "368369",
+    "name": "明珠台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/明珠.png"
+  },
+  "368370": {
+    "epgid": "368370",
+    "name": "Arirang TV",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ARIRANGTV.png"
+  },
+  "368371": {
+    "epgid": "368371",
+    "name": "天映經典頻道",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天映.png"
+  },
+  "368373": {
+    "epgid": "368373",
+    "name": "DW",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DW.png"
+  },
+  "368375": {
+    "epgid": "368375",
+    "name": "中央電視台綜合頻道 (港澳版)",
+    "logo": ""
+  },
+  "368376": {
+    "epgid": "368376",
+    "name": "SUPER FREE",
+    "logo": ""
+  },
+  "368377": {
+    "epgid": "368377",
+    "name": "亞洲新聞台",
+    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128175001663894_17.png"
+  },
+  "368378": {
+    "epgid": "368378",
+    "name": "測試頻道",
+    "logo": ""
+  },
+  "368379": {
+    "epgid": "368379",
+    "name": "myTV SUPER直播足球5台",
+    "logo": ""
+  },
+  "368380": {
+    "epgid": "368380",
+    "name": "SUPER Kids Channel",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SUPERKIDSCHANNEL.png"
+  },
+  "368381": {
+    "epgid": "368381",
+    "name": "粵語片台",
+    "logo": ""
   },
   "368550": {
     "epgid": "368550",
@@ -7552,6 +6357,16 @@
   "368553": {
     "epgid": "368553",
     "name": "港台电视34",
+    "logo": ""
+  },
+  "397763": {
+    "epgid": "397763",
+    "name": "myTV SUPER直播足球2台",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYTVSUPER.png"
+  },
+  "398976": {
+    "epgid": "398976",
+    "name": "myTV SUPER直播足球6台",
     "logo": ""
   },
   "410275": {
@@ -7618,6 +6433,11 @@
     "epgid": "410288",
     "name": "tvN",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVN.png"
+  },
+  "410289": {
+    "epgid": "410289",
+    "name": "KBS World",
+    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128132005125401_90.png"
   },
   "410292": {
     "epgid": "410292",
@@ -7914,6 +6734,11 @@
     "name": "Now Sports 1",
     "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129174639455108_81.png"
   },
+  "410397": {
+    "epgid": "410397",
+    "name": "Now Sports 2",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129175553438313_10.png"
+  },
   "410398": {
     "epgid": "410398",
     "name": "Now Sports 3",
@@ -8034,16 +6859,6 @@
     "name": "France 24 (French)",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FRANCE24.png"
   },
-  "410426": {
-    "epgid": "410426",
-    "name": "GMA Pinoy TV",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16.png"
-  },
-  "410427": {
-    "epgid": "410427",
-    "name": "GMA Life TV",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129231930209109_68.png"
-  },
   "412087": {
     "epgid": "412087",
     "name": "HITS MOVIES",
@@ -8064,6 +6879,11 @@
     "name": "Now Sports 英超7台",
     "logo": "https://epg.pw/media/images/epg/2025/03/07/20250307072905772044_53.png"
   },
+  "416310": {
+    "epgid": "416310",
+    "name": "myTV SUPER直播足球7台",
+    "logo": ""
+  },
   "420138": {
     "epgid": "420138",
     "name": "TV5MONDE Style",
@@ -8073,381 +6893,6 @@
     "epgid": "421332",
     "name": "Now Sports 647",
     "logo": "https://epg.pw/media/images/epg/2025/04/03/20250403080005697064_74.png"
-  },
-  "540037": {
-    "epgid": "540037",
-    "name": "深圳衛視",
-    "logo": "https://epg.pw/media/images/epg/2026/04/25/20260425064010279369_85.png"
-  },
-  "565551": {
-    "epgid": "565551",
-    "name": "ViuTVsix",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/VIUTVSIX.png"
-  },
-  "565569": {
-    "epgid": "565569",
-    "name": "ViuTV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/VIUTV.png"
-  },
-  "565602": {
-    "epgid": "565602",
-    "name": "Now 影視點播站",
-    "logo": "https://epg.pw/media/images/epg/2025/10/22/20251022040351932889_34.png"
-  },
-  "565676": {
-    "epgid": "565676",
-    "name": "MOOV 演唱會/MV台",
-    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128133738183109_51.png"
-  },
-  "565678": {
-    "epgid": "565678",
-    "name": "Netflix",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129140355751556_35.png"
-  },
-  "567240": {
-    "epgid": "567240",
-    "name": "Now Sports 英超8台",
-    "logo": "https://epg.pw/media/images/epg/2026/09/09/20260909064820148475_75.png"
-  },
-  "567241": {
-    "epgid": "567241",
-    "name": "Now Sports 英超9台",
-    "logo": "https://epg.pw/media/images/epg/2026/09/09/20260909065413273111_32.png"
-  },
-  "571821": {
-    "epgid": "571821",
-    "name": "euronews",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EURONEWS.png"
-  },
-  "574571": {
-    "epgid": "574571",
-    "name": "港台电视33",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/港台电视33.png"
-  },
-  "574572": {
-    "epgid": "574572",
-    "name": "港台电视35",
-    "logo": ""
-  },
-  "587663": {
-    "epgid": "587663",
-    "name": "Now True",
-    "logo": "https://epg.pw/media/images/epg/2026/12/02/20261202040741021583_90.png"
-  },
-  "368322": {
-    "epgid": "368322",
-    "name": "PopC",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/POPC.png"
-  },
-  "368323": {
-    "epgid": "368323",
-    "name": "娛樂新聞台",
-    "logo": ""
-  },
-  "368325": {
-    "epgid": "368325",
-    "name": "千禧經典台",
-    "logo": ""
-  },
-  "368326": {
-    "epgid": "368326",
-    "name": "tvN",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVN.png"
-  },
-  "368327": {
-    "epgid": "368327",
-    "name": "半島電視台英語頻道",
-    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128185426183255_39.png"
-  },
-  "368328": {
-    "epgid": "368328",
-    "name": "myTV SUPER直播足球4台",
-    "logo": ""
-  },
-  "368330": {
-    "epgid": "368330",
-    "name": "中國電影頻道",
-    "logo": ""
-  },
-  "368332": {
-    "epgid": "368332",
-    "name": "ROCK綜藝娛樂",
-    "logo": ""
-  },
-  "368334": {
-    "epgid": "368334",
-    "name": "myTV SUPER 18台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYTVSUPER18.png"
-  },
-  "368335": {
-    "epgid": "368335",
-    "name": "亞洲劇台",
-    "logo": ""
-  },
-  "368336": {
-    "epgid": "368336",
-    "name": "Nickelodeon",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKELODEON.png"
-  },
-  "368337": {
-    "epgid": "368337",
-    "name": "NHK World-Japan",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NHKWORLD.png"
-  },
-  "368339": {
-    "epgid": "368339",
-    "name": "Thrill",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/THRILL.png"
-  },
-  "368340": {
-    "epgid": "368340",
-    "name": "東方衛視國際頻道",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129153959826528_66.png"
-  },
-  "368342": {
-    "epgid": "368342",
-    "name": "France 24",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/FRANCE24.png"
-  },
-  "368344": {
-    "epgid": "368344",
-    "name": "華語劇台",
-    "logo": ""
-  },
-  "368345": {
-    "epgid": "368345",
-    "name": "myTV SUPER直播足球3台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYTVSUPER.png"
-  },
-  "368346": {
-    "epgid": "368346",
-    "name": "CGTN (中國環球電視網)英語頻道",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png"
-  },
-  "368347": {
-    "epgid": "368347",
-    "name": "CGTN (中國環球電視網)記錄頻道",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png"
-  },
-  "368348": {
-    "epgid": "368348",
-    "name": "美亞電影台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/美亚电影.png"
-  },
-  "368350": {
-    "epgid": "368350",
-    "name": "KIX",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/KIX.png"
-  },
-  "368351": {
-    "epgid": "368351",
-    "name": "黃金華劇台",
-    "logo": ""
-  },
-  "368353": {
-    "epgid": "368353",
-    "name": "戲曲台",
-    "logo": ""
-  },
-  "368355": {
-    "epgid": "368355",
-    "name": "Love Nature HD,Love Nature",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LOVENATURE.png"
-  },
-  "368356": {
-    "epgid": "368356",
-    "name": "Global Trekker",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/GLOBALTREKKER.png"
-  },
-  "368357": {
-    "epgid": "368357",
-    "name": "無線衛星亞洲台",
-    "logo": ""
-  },
-  "368358": {
-    "epgid": "368358",
-    "name": "黃金翡翠台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/翡翠.png"
-  },
-  "368359": {
-    "epgid": "368359",
-    "name": "無綫新聞台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/无线新闻.png"
-  },
-  "368361": {
-    "epgid": "368361",
-    "name": "TVB Plus",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TVBPLUS.png"
-  },
-  "368362": {
-    "epgid": "368362",
-    "name": "ROCK Action",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ROCKACTION.png"
-  },
-  "368363": {
-    "epgid": "368363",
-    "name": "無線衛星新聞台",
-    "logo": ""
-  },
-  "368364": {
-    "epgid": "368364",
-    "name": "Love Nature 4K",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/LOVENATURE4K.png"
-  },
-  "368366": {
-    "epgid": "368366",
-    "name": "翡翠台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/翡翠.png"
-  },
-  "368367": {
-    "epgid": "368367",
-    "name": "Nick Jr",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKJR.png"
-  },
-  "368368": {
-    "epgid": "368368",
-    "name": "ZooMoo",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ZOOMOO.png"
-  },
-  "368369": {
-    "epgid": "368369",
-    "name": "明珠台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/明珠.png"
-  },
-  "368370": {
-    "epgid": "368370",
-    "name": "Arirang TV",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ARIRANGTV.png"
-  },
-  "368371": {
-    "epgid": "368371",
-    "name": "天映經典頻道",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/天映.png"
-  },
-  "368373": {
-    "epgid": "368373",
-    "name": "DW",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/DW.png"
-  },
-  "368375": {
-    "epgid": "368375",
-    "name": "中央電視台綜合頻道 (港澳版)",
-    "logo": ""
-  },
-  "368376": {
-    "epgid": "368376",
-    "name": "SUPER FREE",
-    "logo": ""
-  },
-  "368377": {
-    "epgid": "368377",
-    "name": "亞洲新聞台",
-    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128175001663894_17.png"
-  },
-  "368378": {
-    "epgid": "368378",
-    "name": "測試頻道",
-    "logo": ""
-  },
-  "368379": {
-    "epgid": "368379",
-    "name": "myTV SUPER直播足球5台",
-    "logo": ""
-  },
-  "368380": {
-    "epgid": "368380",
-    "name": "SUPER Kids Channel",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SUPERKIDSCHANNEL.png"
-  },
-  "368381": {
-    "epgid": "368381",
-    "name": "粵語片台",
-    "logo": ""
-  },
-  "397763": {
-    "epgid": "397763",
-    "name": "myTV SUPER直播足球2台",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MYTVSUPER.png"
-  },
-  "398976": {
-    "epgid": "398976",
-    "name": "myTV SUPER直播足球6台",
-    "logo": ""
-  },
-  "410397": {
-    "epgid": "410397",
-    "name": "Now Sports 2",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129175553438313_10.png"
-  },
-  "410428": {
-    "epgid": "410428",
-    "name": "GMA News TV",
-    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129233056350233_48.png"
-  },
-  "410429": {
-    "epgid": "410429",
-    "name": "TFC",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TFC.png"
-  },
-  "410430": {
-    "epgid": "410430",
-    "name": "Sony TV (India)",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONY.png"
-  },
-  "410431": {
-    "epgid": "410431",
-    "name": "Sony MAX",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONYMAX.png"
-  },
-  "410432": {
-    "epgid": "410432",
-    "name": "Sony SAB",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONYSAB.png"
-  },
-  "410433": {
-    "epgid": "410433",
-    "name": "MTV India",
-    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MTV.png"
-  },
-  "410435": {
-    "epgid": "410435",
-    "name": "Zee Cinema International",
-    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130005235041882_38.png"
-  },
-  "410436": {
-    "epgid": "410436",
-    "name": "Zee TV",
-    "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042222390497_98.png"
-  },
-  "410437": {
-    "epgid": "410437",
-    "name": "Zee News",
-    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130011902266984_55.png"
-  },
-  "410438": {
-    "epgid": "410438",
-    "name": "Star Gold",
-    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130012415432693_88.png"
-  },
-  "410439": {
-    "epgid": "410439",
-    "name": "STAR PLUS",
-    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130014728926986_40.png"
-  },
-  "410440": {
-    "epgid": "410440",
-    "name": "Star Bharat",
-    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130020518427329_18.png"
-  },
-  "416310": {
-    "epgid": "416310",
-    "name": "myTV SUPER直播足球7台",
-    "logo": ""
-  },
-  "420293": {
-    "epgid": "420293",
-    "name": "COLORS",
-    "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042605957464_10.png"
   },
   "425921": {
     "epgid": "425921",
@@ -8634,6 +7079,11 @@
     "name": "ROCK Extreme",
     "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/ROCKEXTREME.png"
   },
+  "540037": {
+    "epgid": "540037",
+    "name": "深圳衛視",
+    "logo": "https://epg.pw/media/images/epg/2026/04/25/20260425064010279369_85.png"
+  },
   "548540": {
     "epgid": "548540",
     "name": "NewTV古裝劇場 (免費)",
@@ -8659,10 +7109,55 @@
     "name": "The Indonesia Channel (免費)",
     "logo": ""
   },
-  "565681": {
-    "epgid": "565681",
-    "name": "成人極品台",
-    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130022257833990_66.png"
+  "565551": {
+    "epgid": "565551",
+    "name": "ViuTVsix",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/VIUTVSIX.png"
+  },
+  "565569": {
+    "epgid": "565569",
+    "name": "ViuTV",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/VIUTV.png"
+  },
+  "565602": {
+    "epgid": "565602",
+    "name": "Now 影視點播站",
+    "logo": "https://epg.pw/media/images/epg/2025/10/22/20251022040351932889_34.png"
+  },
+  "565676": {
+    "epgid": "565676",
+    "name": "MOOV 演唱會/MV台",
+    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128133738183109_51.png"
+  },
+  "565678": {
+    "epgid": "565678",
+    "name": "Netflix",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129140355751556_35.png"
+  },
+  "567240": {
+    "epgid": "567240",
+    "name": "Now Sports 英超8台",
+    "logo": "https://epg.pw/media/images/epg/2026/09/09/20260909064820148475_75.png"
+  },
+  "567241": {
+    "epgid": "567241",
+    "name": "Now Sports 英超9台",
+    "logo": "https://epg.pw/media/images/epg/2026/09/09/20260909065413273111_32.png"
+  },
+  "571821": {
+    "epgid": "571821",
+    "name": "euronews",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/EURONEWS.png"
+  },
+  "574571": {
+    "epgid": "574571",
+    "name": "港台电视33",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/港台电视33.png"
+  },
+  "574572": {
+    "epgid": "574572",
+    "name": "港台电视35",
+    "logo": ""
   },
   "579010": {
     "epgid": "579010",
@@ -8699,15 +7194,105 @@
     "name": "SeaVa Kids (免費)",
     "logo": ""
   },
+  "587663": {
+    "epgid": "587663",
+    "name": "Now True",
+    "logo": "https://epg.pw/media/images/epg/2026/12/02/20261202040741021583_90.png"
+  },
   "590910": {
     "epgid": "590910",
     "name": "Fashion TV (免費)",
     "logo": ""
   },
-  "410289": {
-    "epgid": "410289",
-    "name": "KBS World",
-    "logo": "https://epg.pw/media/images/epg/2025/01/28/20250128132005125401_90.png"
+  "410426": {
+    "epgid": "410426",
+    "name": "GMA Pinoy TV",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16.png"
+  },
+  "410427": {
+    "epgid": "410427",
+    "name": "GMA Life TV",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129231930209109_68.png"
+  },
+  "410428": {
+    "epgid": "410428",
+    "name": "GMA News TV",
+    "logo": "https://epg.pw/media/images/epg/2025/01/29/20250129233056350233_48.png"
+  },
+  "410429": {
+    "epgid": "410429",
+    "name": "TFC",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/TFC.png"
+  },
+  "410430": {
+    "epgid": "410430",
+    "name": "Sony TV (India)",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONY.png"
+  },
+  "410431": {
+    "epgid": "410431",
+    "name": "Sony MAX",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONYMAX.png"
+  },
+  "410432": {
+    "epgid": "410432",
+    "name": "Sony SAB",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/SONYSAB.png"
+  },
+  "410433": {
+    "epgid": "410433",
+    "name": "MTV India",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/MTV.png"
+  },
+  "410435": {
+    "epgid": "410435",
+    "name": "Zee Cinema International",
+    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130005235041882_38.png"
+  },
+  "410436": {
+    "epgid": "410436",
+    "name": "Zee TV",
+    "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042222390497_98.png"
+  },
+  "410437": {
+    "epgid": "410437",
+    "name": "Zee News",
+    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130011902266984_55.png"
+  },
+  "410438": {
+    "epgid": "410438",
+    "name": "Star Gold",
+    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130012415432693_88.png"
+  },
+  "410439": {
+    "epgid": "410439",
+    "name": "STAR PLUS",
+    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130014728926986_40.png"
+  },
+  "410440": {
+    "epgid": "410440",
+    "name": "Star Bharat",
+    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130020518427329_18.png"
+  },
+  "420293": {
+    "epgid": "420293",
+    "name": "COLORS",
+    "logo": "https://epg.pw/media/images/epg/2025/02/12/20250212042605957464_10.png"
+  },
+  "565681": {
+    "epgid": "565681",
+    "name": "成人極品台",
+    "logo": "https://epg.pw/media/images/epg/2025/01/30/20250130022257833990_66.png"
+  },
+  "368336": {
+    "epgid": "368336",
+    "name": "Nickelodeon",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKELODEON.png"
+  },
+  "368367": {
+    "epgid": "368367",
+    "name": "Nick Jr",
+    "logo": "https://gcore.jsdelivr.net/gh/taksssss/tv/icon/NICKJR.png"
   },
   "565680": {
     "epgid": "565680",
